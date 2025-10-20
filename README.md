@@ -12,7 +12,7 @@
     &middot;
     <a href="https://www.hackerrank.com/profile/hailybellesteve1">HackerRank</a>
     &middot;
-    <a href="layerseven.tech/">Future Site</a>
+    <a href="https://layerseven.tech/">Future Site</a>
   </p>
 </div>
 
