@@ -1,61 +1,159 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/intelligence-field.png">
+    <img src="./assets/intelligence-field.gif" alt="" width="100%">
+  </picture>
+</p>
+
 <div align="center">
-  <a href="https://github.com/hailystevens/HailyStevens/">
-    <img src="https://static.myfigurecollection.net/upload/pictures/2023/09/12/3751290.gif" alt="Cute" width="160" height="160">
-  </a>
 
-<h3 align="center">Haily Belle</h3>
+# Haily Stevens
 
-  <p align="center">
-    *⋆☆✩⋆*⋆✮✮⋆*⋆☆✩⋆*⋆✮✮⋆*⋆☆✩⋆*⋆✮✮⋆*
-    <br />
-    <a href="https://www.linkedin.com/in/hailystevens/">LinkedIn</a>
-    &middot;
-    <a href="https://www.hackerrank.com/profile/hailybellesteve1">HackerRank</a>
-    &middot;
-    <a href="https://layerseven.tech/">Future Site</a>
-  </p>
+**Engineering the systems behind intelligent software.**
+
 </div>
 
-# Mission-driven. Systems-focused. Adversary-aware.
-* []() Systems and Data Analyst
-* []() Web development and Scripting
-* []() Bachelors of Cybersecurity & Information Assurance
+I build software that turns structured data into searchable offline manuals. I’m exploring how AI agents can help maintain them and where to draw the line on autonomy.
 
-## Build a Better README.md
+**What does an AI agent have to prove before it can change a manual on its own?**
 
-- [Abblix/Oidc.Server](https://github.com/Abblix/Oidc.Server#readme) - Project banner with informative badges. Clear project description, certification details with informative tables, and unicode icons. Detailed installation guide, links to comprehensive documentation and a getting started guide, and licensing information. Easy navigation with a table of contents for quick access to all sections.
-- [ai/size-limit](https://github.com/ai/size-limit#readme) - Project logo, clear description, screenshot, step-by-step installing instructions.
-- [aimeos/aimeos-typo3](https://github.com/aimeos/aimeos-typo3#readme) - Project logo. Clear description of what the project does. Demo screenshot. TOC for easy navigation. Easy installation and setup sections with screenshots. Links for further reading.
-- [alichtman/shallow-backup](https://github.com/alichtman/shallow-backup#readme) - Clear description of what the project does. GIF Demo. TOC for easy navigation. Badges. Links for further reading. Simple install instructions.
-- [alichtman/stronghold](https://github.com/alichtman/stronghold#readme) - Project logo. Clear description of what the project does. GIF Demo. TOC for easy navigation. Badges. Links for further reading. Simple install instructions.
-- [amitmerchant1990/electron-markdownify](https://github.com/amitmerchant1990/electron-markdownify#readme) - Project logo. Minimalist description of what it is. GIF demo of the project. Key features. How to install guide. Credits.
-- [amplication/amplication](https://github.com/amplication/amplication#readme) - Clear project logo. Brief explanation. All features explained. Clean documentation. Useful links (website, docs, discord). List of contributors with their pictures and usernames.
-- [ankitwasankar/mftool-java](https://github.com/ankitwasankar/mftool-java#readme) - Project logo with a short display of what can be achieved with it, TOC for easy navigation, important badges, clean installation guide, and multiple code snippets showing how to use the functionality.
-- [AntonioFalcaoJr/EventualShop](https://github.com/AntonioFalcaoJr/EventualShop#readme) - The project has a logo and well-defined sections such as: information about the project, the architectural solution, along with reference links such as articles, videos, and documentation. It explains how to run the project in different environments (development and production). It has documented load tests, it also describes which technologies are used, and it has diagrams for the archetype.
-- [aregtech/areg-sdk](https://github.com/aregtech/areg-sdk#readme) - Logo. Multiple info and statistics badges. List of contributors and stargazers with pictures. TOC and "Back to top" links for easy navigation. Headlines with graphics. Topic hide/show menu. Project description and philosophy. Clone and integration instructions. Quick build with multiple tools. Tools configuration instructions. Reference to examples and Demo projects. Reference to use cases. References to guidance and Wiki pages. Links with badges to contact. Links with badges to share the project on social networks.
+<p align="center">
+  <a href="#the-second-pen">The&nbsp;failure</a> ·
+  <a href="#resolving-a-reference">Lookup</a> ·
+  <a href="#where-the-agent-stops">Authority</a> ·
+  <a href="#the-missing-reply">Recovery</a> ·
+  <a href="#six-seconds-worth-finding">Scaling</a> ·
+  <a href="#the-first-offline-launch">Offline&nbsp;use</a>
+</p>
 
-## Architecture
+## The second pen
 
-Diagrams, source code maps, and discussing invariants and design decisions
-- [esbuild](https://github.com/evanw/esbuild/blob/main/docs/architecture.md) - Great use of graphics for visualisations and project structure. Includes a list of important principles for the project.
-- [Flutter Engine](https://github.com/flutter/flutter/blob/master/docs/about/The-Engine-architecture.md) - Good use of high level diagrams to show the stack and its parts. Describes the main processes. Describes platform invariants.
-- [GitLab](https://gitlab.com/gitlab-org/charts/gitlab/-/tree/master/doc/architecture) - Calls out design decisions.
-- [Linux cryptography](https://github.com/torvalds/linux/blob/master/Documentation/crypto/architecture.rst) - Calls out different types of components, provides searchable areas, calls out invariants of different components, and describes structure with diagrams.
-- [Neovim](https://github.com/neovim/neovim/blob/master/src/nvim/README.md) - Describes the main processes/lifecycle.
-- [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh/wiki/Design) - Describes the initialization process, calls out environment requirements.
-- [Redis](https://github.com/redis/redis/blob/unstable/README.md) - Good source code map. Overviews of key files. Good use of documentation comments in-code rather than inline comments.
-- [Tauri](https://github.com/tauri-apps/tauri/blob/dev/ARCHITECTURE.md) - Well made source code map, discusses architecture considerations, calls out important dependencies.
-- [VS Code](https://github.com/microsoft/vscode/wiki/Source-Code-Organization) - Good use of high-level diagrams. Describes source organisation.
+Imagine an AI agent repairing a broken link in the manual for the P1, a fictional pen plotter. The new link opens, the heading reads *Align the pen*, and the link checker reports success.
 
-## Creating GIFs
+The first instruction says **“Select pen 2.”**
 
-Embedding an animated gif in your README quickly demonstrates what your project does and catches the reader's eye. Here are a few programs that can help you quickly create gifs for your project:
+The P1 has one pen.
 
-- [Gifski](https://github.com/sindresorhus/Gifski#readme) - **FREE** - More vivid colors than the rest, but still keeps size low.
-- [Giphy Capture](https://giphy.com/apps/giphycapture) - **FREE** - Easy to upload to giphy.com, with a slightly annoying UX.
-- [LICEcap](https://www.cockos.com/licecap/) - **FREE** - Less intuitive, but with more features.
-- [Peek](https://github.com/phw/peek#readme) - **FREE** - Simple and easy to use for Linux users.
-- [ScreenToGif](https://github.com/NickeManarin/ScreenToGif/) - **FREE** - Open source, with a customizable UI and easily editable GIFs, easy to get started.
-- [terminalizer](https://github.com/faressoft/terminalizer) - **FREE** - Record your terminal and generate animated GIF images or share a web player.
-- [ttystudio](https://github.com/chjj/ttystudio#readme) - **FREE** - For command-line tools, a terminal-to-GIF recorder minus the headaches.
-- [vhs](https://github.com/charmbracelet/vhs) - **FREE** - Generate beautiful terminal GIFs with a simple scripting language
+<p align="center">
+  <img src="./assets/plotters.png" width="680" alt="The P1 plotter has one pen. The P2 has two.">
+</p>
+
+The agent picked the P2 procedure. Both machines use the same heading, and the checker did its job. The release process mistook **reachability** for **applicability**.
+
+When a defect turns up late, I ask which earlier check had enough information to catch it. The software that builds the manual knows which machine the release covers. That’s where I’d enforce the rule.
+
+## Resolving a reference
+
+The file moved, but the source still names procedure `CAL-17` and step `zero`. The P1 release manifest pins that procedure to revision 4. The lookup key is `(P1, 4, CAL-17, zero)`.
+
+<p align="center">
+  <img src="./assets/resolution.png" width="680" alt="All three candidates contain CAL-17, step zero. P2 revision 4 is for another machine. P1 revision 3 is out of date. Only P1 revision 4 matches the requested key.">
+</p>
+
+With that key, I can skip the model. **An automatic repair requires exactly one matching destination.** If the catalog returns none, the target is missing. If it returns several, the reference is ambiguous. Both cases stop the repair.
+
+If the only clue is *align the pen*, I’d ask the model to rank plausible passages and show the source behind each suggestion. The editor decides which procedure the author meant.
+
+<details>
+<summary><strong>Try it in Python</strong> · Two pages claim the same ID</summary>
+
+Assigning `index[key] = path` twice silently replaces the first value. A set keeps conflicting paths visible and ignores repeated copies of the same mapping. This example assumes the catalog has already resolved aliases to canonical paths.
+
+```python
+def resolve(rows, key):
+    paths = {path for ref, path in rows if ref == key}
+    if len(paths) != 1:
+        raise LookupError(f"{len(paths)} destinations")
+    return next(iter(paths))
+
+
+p1 = ("P1", 4, "CAL-17", "zero")
+p2 = ("P2", 4, "CAL-17", "zero")
+old = ("P1", 3, "CAL-17", "zero")
+
+other = [(p2, "p2/align#zero"),
+         (old, "v3/align#zero")]
+valid = other + [(p1, "p1/align#zero")]
+conflict = valid + [(p1, "p1/setup#zero")]
+
+for rows in (other, valid, conflict):
+    try:
+        print(resolve(rows, p1))
+    except LookupError as error:
+        print(error)
+```
+
+The three runs print `0 destinations`, `p1/align#zero`, and `2 destinations`. This example scans the catalog for each lookup. For a full manual I’d build a dictionary of sets once per release.
+
+</details>
+
+## Where the agent stops
+
+The agent reads version 12 of a draft page. While it works, an editor corrects the link and saves version 13. Even an otherwise valid repair could now overwrite the editor’s work.
+
+<p align="center">
+  <img src="./assets/authority.png" width="680" alt="The agent read version 12 of the source page. The editor saved version 13. A write conditional on version 12 fails and preserves the editor’s change.">
+</p>
+
+The agent can request a change to one link in a draft. The publishing service checks the target against the approved manifest, then writes the change **only if the page is still at version 12**. The agent has no permission to change the manifest or publish a release.
+
+This is **optimistic concurrency control**. The version check and the write happen in one atomic operation. Doing them separately would leave time for another edit to slip through. Here the service rejects the stale request and preserves version 13.
+
+## The missing reply
+
+On another run, the worker handling the repair records its intended edit, sends the request, then crashes. On restart, the log still says *pending*. Two different histories fit that one word.
+
+<p align="center">
+  <img src="./assets/recovery.png" width="680" alt="A lost request leaves the page unchanged. A lost reply can leave the page updated. In both cases the job log still says pending.">
+</p>
+
+Before retrying, I’d read the stored page.
+
+- **The intended link is present.** Verify it against the release and finish the job.
+- **The original version is unchanged.** Allow one more conditional write.
+- **The page changed and the link still needs repair.** Stop for review.
+
+The page tells me whether the desired result is in place. To know *who put it there*, I’d record the request ID and the writer’s identity in the same transaction as the change.
+
+## Six seconds worth finding
+
+Suppose the manual takes 96 seconds to build on one worker. Of those, 32 seconds must run in sequence. The remaining 64 split evenly across workers. Starting with eight workers, would you double the worker count or eliminate a duplicate six-second scan in the serial stage?
+
+<p align="center">
+  <img src="./assets/build-time.png" width="680" alt="Illustrative rebuild times. Eight workers take 40 seconds. Sixteen take 36 seconds. Eight workers with a redundant six-second scan removed take 34 seconds.">
+</p>
+
+Doubling the workers saves **four seconds**. Reusing the scan result saves **six**. I’d reuse it if both scans read identical inputs and enforce identical rules. A scan of the finished package earns its place because packaging itself can break a link.
+
+The first two bars apply [Amdahl’s law](https://cvw.cac.cornell.edu/parallel/efficiency/amdahls-law) to a fixed workload. Build time in seconds is `32 + 64 / workers`. The third bar cuts the serial part to 26 seconds. These illustrative times assume ideal parallel scaling and no coordination overhead.
+
+## The first offline launch
+
+I’d keep the model on the publishing side. Once the guide ships, the reader should be able to follow that link without a model, an account on the build server, or a network connection.
+
+<p align="center">
+  <img src="./assets/offline.png" width="680" alt="The reader uses local pages, an index and a link map to open P1, revision 4, procedure CAL-17, step zero while offline.">
+</p>
+
+For the acceptance test, I’d disconnect the machine **before the first launch**. A warm cache can hide a missing file. In a fresh profile, I’d find the source page through local search, follow the repaired link, and check the destination against all four fields in the approved P1 reference.
+
+Then I’d run the regression test I care about most. **Remove the correct P1 target and leave its most convincing substitute in place.** The build should stop and name the missing step.
+
+What if the *approved P1 page itself* says “Select pen 2”? Every link check above would pass. If that error kept recurring, I’d store the pen number as a field on the step, validate it against the machine’s available pens, and generate the instruction from the validated value.
+
+<details>
+<summary><strong>Would I keep the AI in this system?</strong></summary>
+
+I’d compare two workflows on matched cases with known answers, including some with no valid target. Both would give editors exact lookup and search. One would also offer ranked suggestions from the model.
+
+I’d measure time to a verified repair, the share of resolvable cases fixed correctly, and how often a missing target leads to an accepted bad link. An agent that declines every task can look flawless on that last measure alone.
+
+I’d keep the model where it saves editors time on ambiguous references without increasing the rate of incorrect repairs.
+
+</details>
+
+**I want to be able to replace the model without changing what counts as a correct repair.**
+
+---
+
+<p align="center"><a href="https://www.linkedin.com/in/hailystevens/">LinkedIn</a> &nbsp;·&nbsp; <a href="#haily-stevens">Back to top</a></p>
